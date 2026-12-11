@@ -1,7 +1,7 @@
 # openloops-github-pr
 
 [![npm](https://img.shields.io/npm/v/openloops-github-pr)](https://www.npmjs.com/package/openloops-github-pr)
-[![CI](https://github.com/YOUR_GITHUB_USER/openloops-github-pr/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USER/openloops-github-pr/actions/workflows/ci.yml)
+[![CI](https://github.com/Isaacprogi/openloops-github-pr/actions/workflows/ci.yml/badge.svg)](https://github.com/Isaacprogi/openloops-github-pr/actions/workflows/ci.yml)
 
 A ready-made [openloops](https://github.com/jbarcosdev/openloops) agent, plus the tools behind it, for working with GitHub pull requests from a chat.
 
@@ -11,7 +11,7 @@ A ready-made [openloops](https://github.com/jbarcosdev/openloops) agent, plus th
 
 The package gives you two layers. Use `createPrAgent()` for a configured agent, or `createPrTools()` to add the tools to an agent you already have.
 
-**Want to see it working first?** The [pr-agent-playground](https://github.com/YOUR_GITHUB_USER/pr-agent-playground) repo has a chat UI, a sandbox repo and a script that creates test pull requests, so you can try every tool on a real project in about ten minutes.
+**Want to see it working first?** The [pr-agent-playground](https://github.com/Isaacprogi/pr-agent-playground) repo has a chat UI, a sandbox repo and a script that creates test pull requests, so you can try every tool on a real project in about ten minutes.
 
 ## Contents
 
@@ -128,7 +128,7 @@ A personal token is fine for testing. In a real product, each user should connec
 
 ## Try it with a real agent
 
-The fastest way is the [pr-agent-playground](https://github.com/YOUR_GITHUB_USER/pr-agent-playground) repo. It has its own README with a full walkthrough.
+The fastest way is the [pr-agent-playground](https://github.com/Isaacprogi/pr-agent-playground) repo. It has its own README with a full walkthrough.
 
 To run the script in this repo instead:
 

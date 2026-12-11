@@ -1,6 +1,6 @@
 {
   "name": "openloops-github-pr",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A ready-made openloops agent and tools for working with GitHub pull requests: list, inspect, review diffs and comment, with confirmation before anything is written.",
   "license": "Apache-2.0",
   "keywords": [

@@ -1,0 +1,54 @@
+{
+  "name": "openloops-github-pr",
+  "version": "0.1.0",
+  "description": "A ready-made openloops agent and tools for working with GitHub pull requests: list, inspect, review diffs and comment, with confirmation before anything is written.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "openloops",
+    "agent",
+    "github",
+    "pull-request",
+    "ai",
+    "tools"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isaacprogi/openloops-github-pr.git"
+  },
+  "homepage": "https://github.com/isaacprogi/openloops-github-pr#readme",
+  "bugs": {
+    "url": "https://github.com/isaacprogi/openloops-github-pr/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "nanosaas": ">=0.15.0",
+    "openloops": ">=0.27.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "nanosaas": "^0.15.0",
+    "openloops": "^0.27.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

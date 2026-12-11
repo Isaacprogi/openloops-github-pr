@@ -130,17 +130,6 @@ A personal token is fine for testing. In a real product, each user should connec
 
 The fastest way is the [pr-agent-playground](https://github.com/Isaacprogi/pr-agent-playground) repo. It has its own README with a full walkthrough.
 
-To run the script in this repo instead:
-
-1. Start MongoDB, for example `docker run -d -p 27017:27017 mongo:7`.
-2. Clone this repo and run `npm ci`.
-3. Create the `.env` file described above, with MongoDB, a model key and `GITHUB_TOKEN`.
-4. Run it against a repo you can read, and a real pull request number:
-
-   ```bash
-   npx tsx --env-file=.env examples/try.ts owner/repo 42
-   ```
-
 A good run looks like this:
 
 - The first answer is a real summary of that pull request, with its files and check status.
